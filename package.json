@@ -1,0 +1,17 @@
+{
+  "name": "yadro",
+  "version": "0.1.0",
+  "description": "„Ядро“ — агентен харнес за БгГПТ, изцяло на български",
+  "type": "module",
+  "bin": {
+    "yadro": "./bin/yadro.mjs"
+  },
+  "scripts": {
+    "start": "node bin/yadro.mjs",
+    "test": "node test/пазач.test.mjs && node test/процесна-група.test.mjs && node test/съкращаване.test.mjs && node test/съкращаване-интеграция.test.mjs && node test/първи-токен.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
