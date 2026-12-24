@@ -8,7 +8,7 @@
   },
   "scripts": {
     "start": "node bin/yadro.mjs",
-    "test": "node test/пазач.test.mjs && node test/процесна-група.test.mjs && node test/съкращаване.test.mjs && node test/съкращаване-интеграция.test.mjs && node test/първи-токен.test.mjs"
+    "test": "node test/пазач.test.mjs && node test/процесна-група.test.mjs && node test/съкращаване.test.mjs && node test/съкращаване-интеграция.test.mjs && node test/първи-токен.test.mjs && node test/модел.test.mjs"
   },
   "engines": {
     "node": ">=18"
